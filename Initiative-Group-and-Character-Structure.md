@@ -3,6 +3,6 @@
 The following list describes the elements associated with each Init Group and how they are structured/displayed for quick reference: 
 
 * InitGroup  
-**  stores the following states
-* * * 
+*stores the following states: 
+* CharData array 
 * 
