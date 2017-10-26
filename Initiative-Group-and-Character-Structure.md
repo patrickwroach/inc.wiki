@@ -4,5 +4,5 @@ The following list describes the elements associated with each Init Group and ho
 
 * InitGroup  
 +stores the following states: 
-* CharData array 
-* 
+*- CharData array 
+-* 
